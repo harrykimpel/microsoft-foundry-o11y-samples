@@ -6,7 +6,7 @@ The sample sends a pre-recorded German voice prompt asking about the weather and
 
 ## What the sample demonstrates
 
-- **Realtime conversation session** with `gpt-realtime` over WebSocket, including server-side VAD turn detection and input transcription via `gpt-4o-transcribe`.
+- **Realtime conversation session** with `gpt-realtime` over WebSocket, including server-side VAD turn detection and input transcription via `gpt-4o-transcribe` or `MAI-Transcribe-2-Streaming`.
 - **Function calling / tool use** with two tools (`GetCurrentWeather`, `GetDateTime`) the model can invoke mid-conversation.
 - **Audio streaming**: a pre-recorded WAV is sent as input audio; the model's PCM audio response is written incrementally to disk.
 - **OpenTelemetry tracing** of the conversation with custom activities (`main`, `RunAsync`, `Conversation`, and one per server update type) plus GenAI semantic conventions enabled via env vars.
