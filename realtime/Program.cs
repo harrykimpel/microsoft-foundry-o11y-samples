@@ -114,7 +114,8 @@ public static class RealtimeExamples
                         // AudioFormat = new GARealtimePcmAudioFormat(),
                         AudioTranscriptionOptions = new()
                         {
-                            Model = "gpt-4o-transcribe",
+                            //Model = "gpt-4o-transcribe",
+                            Model = "MAI-Transcribe-2-Streaming",
                         },
                         TurnDetection = new RealtimeServerVadTurnDetection(),
                     },
